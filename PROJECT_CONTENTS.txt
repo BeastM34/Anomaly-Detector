@@ -1,0 +1,12 @@
+Core files:
+- requirements.txt
+- generate_data.py
+- hmm_model.py
+- anomaly_detector.py
+- visualization.py
+- main.py
+- README.md
+- REPORT.md
+- data/train_normal.csv
+- data/test_stream.csv
+- results/ (generated when main.py runs)

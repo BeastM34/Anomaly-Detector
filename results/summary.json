@@ -1,0 +1,48 @@
+{
+  "selected_hidden_states": 4,
+  "threshold_mean_log_likelihood": -1.3295749485312143,
+  "threshold_calibration_percentile": 1.0,
+  "window_size": 80,
+  "detection_stride": 10,
+  "metrics": {
+    "true_positive": 625,
+    "false_positive": 705,
+    "false_negative": 0,
+    "true_negative": 2870,
+    "precision": 0.4699248120300752,
+    "recall": 1.0,
+    "f1_score": 0.639386189258312,
+    "accuracy": 0.8321428571428572
+  },
+  "model_selection": [
+    {
+      "n_states": 2,
+      "log_likelihood": -8055.377338740051,
+      "parameters": 13,
+      "bic": 16223.848369206833,
+      "converged": true
+    },
+    {
+      "n_states": 3,
+      "log_likelihood": -8054.002526144692,
+      "parameters": 23,
+      "bic": 16308.093891498218,
+      "converged": true
+    },
+    {
+      "n_states": 4,
+      "log_likelihood": -3328.3760616355366,
+      "parameters": 35,
+      "bic": 6961.23513945843,
+      "converged": true
+    },
+    {
+      "n_states": 5,
+      "log_likelihood": -3321.6392595335437,
+      "parameters": 49,
+      "bic": 7069.5547417293865,
+      "converged": true
+    }
+  ],
+  "note": "Metrics are sample-level; overlapping anomalous windows are OR-combined."
+}
